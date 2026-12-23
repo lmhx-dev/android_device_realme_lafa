@@ -1,0 +1,15 @@
+# TARGET_SYSTEM_EXT_PROP - properties that land in /system_ext/build.prop
+#
+# NOTE: infiniti uses this file for sys.oplus.ifaa.model. On lafa that property
+# is not set by the stock odm (only vendor.oplus.ifaa.need_init=1 is present), so
+# it is intentionally left out here rather than copied over.
+#
+# Add lafa-specific system_ext properties to this file as they are identified.
+ro.mist.display=1440 x 3136, 120 hz
+ro.mist.battery=7000mah
+ro.mist.soc=Snapdragon® 8Elite5
+ro.mist.camera=64MP + 50MP + 20MP
+ro.mist.front=20MP
+ro.mist.platform=SM8850-AC
+ro.mist.screen=6.78' IPS OLED
+ro.mist.device.name=Realme GT8 Pro 

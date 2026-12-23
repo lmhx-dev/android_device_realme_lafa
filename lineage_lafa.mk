@@ -32,3 +32,19 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     DeviceProduct=RMX5200 \
     SystemDevice=RE6030L1 \
     SystemName=RMX5200
+
+# In your device.mk or BoardConfig.mk
+
+# Set maintainer
+MISTOS_MAINTAINER := Lmhx-dev
+
+# Enable GMS with mini package
+WITH_GMS := true
+TARGET_USES_MINI_GAPPS := true
+
+# Enable UI enhancements
+TARGET_ENABLE_BLUR := true
+
+# Enable features
+TARGET_SUPPORTS_QUICK_TAP := true
+BYPASS_CHARGE_SUPPORTED := true
