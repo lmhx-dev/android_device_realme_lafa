@@ -216,3 +216,7 @@ $(call inherit-product, vendor/realme/lafa/lafa-vendor.mk)
 # parsed after this file's whole subtree. See htpr.mk, inherited from
 # lineage_lafa.mk.
 
+
+# Panel color effect
+PRODUCT_PACKAGES += \
+    init.oplus.infiniti.rc
