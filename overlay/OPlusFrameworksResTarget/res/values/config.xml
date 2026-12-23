@@ -33,9 +33,9 @@
          then falls back to element [0] - which is why setting 0-3 through
          `settings put` silently did nothing before this change. -->
     <integer-array name="config_availableColorModes">
-        <item>1</item>
-        <item>0</item>
-        <item>2</item>
+        <item>303</item>
+        <item>301</item>
+        <item>307</item>
     </integer-array>
 
     <!-- Stock sets config_defaultRefreshRate = 0, i.e. no cap.
@@ -84,4 +84,10 @@
     <dimen name="config_auxLightSensorLuxLimit">8500</dimen>
     <string translatable="false" name="config_mainDisplayLightSensorType">android.sensor.light</string>
     <string translatable="false" name="config_auxDisplayLightSensorType">qti.sensor.light_rear</string>
+        <!-- Whether device has VOOC charging support -->
+    <bool name="config_hasVoocCharger">true</bool>
+        <!-- Path to fast charging status file to detect whether an oem fast charger is active -->
+    <string name="config_oemFastChargerStatusPath" translatable="false">/sys/class/power_supply/battery/charge_type</string>
+        <!-- Expected value from fast charging status file  -->
+    <string name="config_oemFastChargerStatusValue" translatable="false">Fast</string>
 </resources>
