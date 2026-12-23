@@ -115,4 +115,8 @@
          as oplus_rc_{top_left,top_right,bottom_left,bottom_right,cutout}.png;
          LineageOS' SystemUI expects the two-name scheme, so they have to be
          regenerated for a 176px radius rather than copied. -->
+     <!-- Charging info current divider, if needed -->
+    <integer name="config_currentInfoDivider" translatable="false">1</integer>
+        <!-- Update battery info every second when device is charging -->
+    <bool name="config_alternateFastchargeInfoUpdate">true</bool>
 </resources>
