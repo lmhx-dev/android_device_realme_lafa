@@ -30,9 +30,9 @@
         <item>Vivid</item>
     </string-array>
     <integer-array name="config_color_mode_options_values" translatable="false">
-        <item>301</item>
-        <item>303</item>
-        <item>307</item>
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
     </integer-array>
 
     <!-- TODO(phase6): config_udfpsEnrollProgressBar is not set. lafa's UDFPS is a
