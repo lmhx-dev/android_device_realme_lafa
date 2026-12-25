@@ -216,3 +216,5 @@ $(call inherit-product, vendor/realme/lafa/lafa-vendor.mk)
 # parsed after this file's whole subtree. See htpr.mk, inherited from
 # lineage_lafa.mk.
 
+# Sensors
+$(call soong_config_set_bool,OPLUS_SENSORS,ENABLE_FUSIONLIGHT,true)
